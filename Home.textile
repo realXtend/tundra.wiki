@@ -1,1 +1,6 @@
 Welcome to the naali wiki!
+
+The actual realXtend wiki is at http://wiki.realxtend.org/ .
+
+Editing there is, however, broken for some unknown reason, so am using this at least as a backup for now. If this is nice, possibly we migrate from that own mediawiki instance (where also need to fight with spammers etc).
+
