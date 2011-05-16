@@ -1,8 +1,18 @@
-copy-pasted from http://wiki.realxtend.org/index.php?title=Building_Naali_from_source_trunk
+(copy-pasted from http://wiki.realxtend.org/index.php?title=Building_Naali_from_source_trunk and updated here)
+
+= Get the code from GitHub =
+
+ git clone http://github.com/realXtend/naali.git
+
+Currently the development version is in the 'tundra' branch, we are in the process of merging it to develop. Do this to use that branch:
+
+ git checkout -b tundra origin/tundra
+
+Then get the dependencies and build according to the instructions for your operating system below:
 
 = WINDOWS =
 == Introduction ==
-<div style="position:relative;top:5px;width:800px;background-color:#F9F9F9; border:thin dotted;margin:0px;padding:20px">
+
 The Naali viewer codebase uses CMake as its build system, so to generate the project solution files for Microsoft Visual Studio 2008 to use, you need to install CMake from http://www.cmake.org/.
 To be able to build the source repository, the first thing you need to do is to obtain (and possibly compile) the dependencies that are required by Naali. The second step is to configure 
 the CMake build script to locate those dependencies, and finally you can compile the viewer solution itself.
@@ -82,7 +92,6 @@ To build Naali using the dependency repository, perform the following:
 </div>
 
 == Building the Viewer ==
-<div style="position:relative;top:5px;width:800px;background-color:#F9F9F9; border:thin dotted;margin:0px;padding:20px">
 === Copying runtime dependencies ===
 # Copy the whole content of <tt>C:\Naali_deps\bin\runtime_deps</tt> to <tt>C:\Naali_trunk\bin</tt>
 #*'''''Note:''''' Windows will ask if you want to override files. Go ahead and override, but if it asks specificly if you want to override contect of '.svn' folder(s) then select no.
@@ -122,27 +131,17 @@ This step will create the Visual Studio solution file from the source files. Cma
  '''Python Modules'''
  <tt>C:\Naali_trunk\bin\pymodules</tt> read the readme.txt from this folder for more information.
 
-</div>
-
 = LINUX =
-<div style="position:relative;top:5px;width:800px;background-color:#F9F9F9; border:thin dotted;margin:0px;padding:20px">
-== Building under Linux ==
+== Ubuntu ==
 
-First, check out the viewer and viewerdeps modules from the
-repository.
-
- (put git checkout info here)
- 
-=== Ubuntu ====
-
-Next, run the tools/build-ubuntu-deps.bash script. It should automagically build the dependencies
-and naali itself. It should be fairly up to date as our buildbot uses it.
+Run the tools/build-ubuntu-deps.bash script. It should automagically build the dependencies
+and naali itself. It should be up to date as our buildbot uses it, i.e. it is ran after any commit to the repository.
 
 If all went well, you can try running the viewer:
  cd bin
  ./viewer
 
-=== Other distributions ===
+== Other distributions ==
 
 You can use the Ubuntu script as a reference to see what packages are needed, and what is installed directly from sources: https://github.com/realXtend/naali/blob/tundra/tools/build-ubuntu-deps.bash
 
@@ -190,5 +189,3 @@ is using.
  ./configure -library
  qmake
  make
-
-</div>
