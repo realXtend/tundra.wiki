@@ -1,4 +1,7 @@
-Welcome to the naali wiki!
+Welcome to the Tundra wiki!
 
-The actual realXtend wiki is at http://wiki.realxtend.org/
+If seeking help and information about Tundra, see "Community" part on top of this page: http://realxtend.org/doxygen/
+
+Note: The realXtend wiki at http://wiki.realxtend.org/ is out-dated.
+
 
