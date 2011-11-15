@@ -17,6 +17,7 @@ weekly acts:
      * Entity-Component Editor (the cool multi-edit!)
      * Drag-and-drop content import + Add content dialog
      * Assets window
+     * Entity Action & Function dialogs
      * the new material editor
      * profiling & debugging
         
