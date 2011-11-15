@@ -27,3 +27,9 @@ long term:
  * IEEE VW group
 
 business meets? e.g. Nordic VW group (reX was already presented there, see realXtend NVVM)
+
+- http://nordicworlds.net/Public/2011/04/16/presentation-of-realxtend-org-by-toni-alatalo-at-nvwn-monthly-meeting/
+
+ - slides: http://www.slideshare.net/eteigland/realxtend-presentation-for-nvwn-april-2011
+
+- virtual worlds 2012 in July?
