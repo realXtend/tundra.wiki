@@ -6,9 +6,13 @@ weekly acts:
 
  * tip of the week - a weekly tutorial?
 
+  - as the way to grow a solid body of 'unit examples', small simple programming etc. examples that teach one thing / demonstrate a certain feature. could we even build a manual incrementally in this way?
+
 - or: 'week in realXtend development' (opensim has just these as news posts, reporting codebase activity)
 
 long term:
+
+- reference manual (see e.g. the Ogre and Blender manuals (Ogre: doxygen(?), Blender Wiki (diff ppl))
 
 - publications such as ACM Multimedia Open Source competition?
 
