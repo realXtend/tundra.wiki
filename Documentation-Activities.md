@@ -18,7 +18,12 @@ long term:
 
 - publications such as ACM Multimedia Open Source competition?
 
-- IEEE Internet Computing article is there already
+- IEEE Internet Computing article is there already:
+  * Internet Computing 2011 Issue No. 5 - September/October
+  * Virtual World Architectures 
+  * http://www.computer.org/csdl/mags/ic/2011/05/index.html
+  * An Entity-Component Model for Extensible Virtual Worlds: http://www.computer.org/csdl/mags/ic/2011/05/mic2011050030-abs.html
+    * "The open source realXtend project has developed a freely available open source virtual world platform that lets anyone create 3D applications." (...)
 
 - bigger demos - Chesapeake Bay as an own project? something else?
 
