@@ -8,6 +8,8 @@ weekly acts:
 
   - as the way to grow a solid body of 'unit examples', small simple programming etc. examples that teach one thing / demonstrate a certain feature. could we even build a manual incrementally in this way?
 
+   * example: Tundra Javascript development / live reload: "Tundra Pong edited live" http://www.youtube.com/watch?v=ty8LdX80KaE
+
 - or: 'week in realXtend development' (opensim has just these as news posts, reporting codebase activity)
 
 long term:
