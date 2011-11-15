@@ -10,6 +10,10 @@ weekly acts:
 
    * example: Tundra Javascript development / live reload: "Tundra Pong edited live" http://www.youtube.com/watch?v=ty8LdX80KaE
 
+   * a quick blog post with a couple videos, as a style example: http://realxtend.wordpress.com/2011/05/14/simple-world-authoring-tools/
+
+   * ideas for topics: using SceneStruct and ECEditor (the cool multi-edit!), using the new material editor, profiling / debugging, ..
+        
 - or: 'week in realXtend development' (opensim has just these as news posts, reporting codebase activity)
 
 long term:
@@ -20,8 +24,7 @@ long term:
 
 - IEEE Internet Computing article is there already:
   * Internet Computing 2011 Issue No. 5 - September/October - Virtual World Architectures: http://www.computer.org/csdl/mags/ic/2011/05/index.html
-  * An Entity-Component Model for Extensible Virtual Worlds: http://www.computer.org/csdl/mags/ic/2011/05/mic2011050030-abs.html
-    * "The open source realXtend project has developed a freely available open source virtual world platform that lets anyone create 3D applications." (...)
+  * An Entity-Component Model for Extensible Virtual Worlds: http://www.computer.org/csdl/mags/ic/2011/05/mic2011050030-abs.html "The open source realXtend project has developed a freely available open source virtual world platform that lets anyone create 3D applications." (...)
 
 - bigger demos - Chesapeake Bay as an own project? something else?
 
