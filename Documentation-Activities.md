@@ -33,3 +33,15 @@ business meets? e.g. Nordic VW group (reX was already presented there, see realX
  - slides: http://www.slideshare.net/eteigland/realxtend-presentation-for-nvwn-april-2011
 
 - virtual worlds 2012 in July?
+
+- NVWN now considers monthly sessionns:
+
+ " 
+NVWN would like to invite you to a "Discussion on a monthly seminar initiative"  to discuss the possibilities for establishing a monthly seminar/presentation at NVWN's newly launched Virtual Centre for Entrepreneurship and Innovation (http://nordicworlds.net/2011/11/14/summary-of-vcei-launch-on-november-9/).
+
+
+The turnout at the launch last Wednesday revealed quite an interest in the topic of entrepreneurial activities in virtual worlds, and we believe a monthly seminar could strengthen the Nordic network of people interested in virtual worlds.
+ 
+
+Please join us on Thursday, November 17, 13:00 to 14:00 CET at the VCEI on SSE’ island in SL: http://slurl.com/secondlife/SSE%20MBA/194/74/2001/?title=SSE%20Virtual%20Center&msg=Welcome%20to%20the%20SSE%20Virtual%20Center!
+"
