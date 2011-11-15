@@ -12,7 +12,13 @@ weekly acts:
 
    * a quick blog post with a couple videos, as a style example: http://realxtend.wordpress.com/2011/05/14/simple-world-authoring-tools/
 
-   * ideas for topics: using SceneStruct and ECEditor (the cool multi-edit!), using the new material editor, profiling / debugging, ..
+   * ideas for topics:
+     **Scene Structure window
+     **Entity-Component Editor (the cool multi-edit!)
+     **Drag-and-drop content import + Add content dialog
+     **Assets window
+     **the new material editor
+     **profiling & debugging
         
 - or: 'week in realXtend development' (opensim has just these as news posts, reporting codebase activity)
 
