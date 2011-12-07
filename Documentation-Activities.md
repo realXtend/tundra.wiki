@@ -13,6 +13,7 @@ weekly acts:
    * a quick blog post with a couple videos, as a style example: http://realxtend.wordpress.com/2011/05/14/simple-world-authoring-tools/
 
    * ideas for topics:
+     * Entity Actions
      * Scene Structure window
      * Entity-Component Editor (the cool multi-edit!)
      * Drag-and-drop content import + Add content dialog
