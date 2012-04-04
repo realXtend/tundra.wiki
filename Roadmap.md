@@ -1,4 +1,4 @@
-realXtend is an open source effort where the development 
+realXtend is an open source effort where the development is driven by business needs in projects in companies. This roadmap is gathered as info from current activities in the various participating companies (currently Ludocraft, Adminotech, Playsign, CIE/Chiru (others?))
 
 ## In development
 
