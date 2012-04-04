@@ -12,6 +12,8 @@ realXtend is an open source effort where the development is driven by business n
 
 * Ludocraft / Ali: interest management test scene, diploma thesis
 
+* Playsign: Flash based simple client, one Tundra scene & app is ported
+
 ## In radar, wanted, not in development
 
 * ...
