@@ -78,3 +78,6 @@ implementing it's renderer for native execution? For mobile apps, NaCl
 in Chrome, and installable apps for desktop/laptops too. Would it go
 nicely on top of GfxApi? Is Three's API really so good that we'd like
 to go with it? (how does it compare/relate with the reX EC model?)
+
+This way we could already develop apps on three for webgl use, and
+later they would run faster / with less energy consumption too?
