@@ -1,9 +1,32 @@
 Evaluating the Mobile Tundra project plan
 
-Two ways to evaluate: A. the plan in itself B. comparison with alternative plans
+Two ways to evaluate: A. the plan in itself B. comparison with
+alternative plans. This are discussed below. But first, a couple of
+requirements from the association board so far:
 
-A. The Mobile Tundra plan in itself
-===================================
+1. Requirements
+===============
+
+About content compatibility
+---------------------------
+
+From a discussion with Francois Garnier / Spinningwire -- content
+compatibility: Want no return to the stone age. Content compatibility
+includes not only the visual assets, but also scripts. Earlier, the
+backwards compatibility breaking transition from Tundra1 to Tundra2
+was close to a disaster -- all the apps that had been just developed,
+stopped working (meeting tools in Majbacka etc. -- I suppose when
+Admino hosting switched from 1 to 2) (also, IIRC we lost that one dev
+making a MMORPG with Tundra then, she got bored/scared about the
+platform breaking under her, and switched to Unity3D).
+
+Tommi Hollström / Adminotech on the same note: an upgrade path is
+needed. (that is: he recognizes that if we e.g. stop using Qt for GUI,
+the old codes can't just work, but it should be clear then how to get
+them back).
+
+2A. The Mobile Tundra plan in itself
+====================================
 
 Seems viable, a solid plan.
 
@@ -15,8 +38,8 @@ Ogre) and Mobile Tundra (without Qt and Ogre). Would we then need to
 develop and maintain those separately forever, for example when a new
 EC is added?
 
-B. Compared to alternative routes
-=================================
+2B. Compared to alternative routes
+==================================
 
 Ogre
 ----
