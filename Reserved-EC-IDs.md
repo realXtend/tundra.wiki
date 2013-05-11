@@ -5,8 +5,11 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
 ## realXtend Tundra
 * 1   - Avatar - AvatarModule
 * 2   - Billboard - OgreRenderingModule
+* 3   - <b>UNUSED</b>
+* 4   - UNUSED/Used by LudoCraft
 * 5   - Script - common/optional EC
 * 6   - Sound - common/optional EC
+* 7   - <b>UNUSED</b>
 * 8   - EnvironmentLight - OgreRenderingModule
 * 9   - Fog - OgreRenderingModule
 * 10  - Sky - OgreRenderingModule
@@ -37,12 +40,21 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
 * 38  - SkyX - SkyXHydrax
 * 39  - Hydrax - SkyXHydrax
 * 40  - LaserPointer - common/optional EC
+* 41   - <b>UNUSED</b>
 * 42  - WidgetBillboard - SceneWidgetComponents
 * 43  - PhysicsMotor - PhysicsModule
+* 44   - <b>UNUSED</b>
+* 45   - <b>UNUSED</b>
+* 46   - <b>UNUSED</b>
+* 47   - <b>UNUSED</b>
+* 48   - <b>UNUSED</b>
+* 49   - <b>UNUSED</b>
+* 50   - <b>UNUSED</b>
+* 51   - <b>UNUSED</b>
 * 52  - GraphicsViewCanvas - CanvasPlugin
 
 ## LudoCraft
-* 4 - Reserved - TODO Maybe consider some other ID and leave 4 to the "core" ID range
+* 4 - Reserved - <b>TODO Maybe consider some other ID and release 4 to the "core" ID range</b>
 
 ## Adminotech
 * 500-??? - Reserved
