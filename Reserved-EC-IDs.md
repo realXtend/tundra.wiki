@@ -33,10 +33,12 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
 * 29  - HoveringText - common/optional EC
 * 30  - TransformGizmo - common/optional EC
 * 31  - Material - OgreRenderingModule
+* 32   - <b>UNUSED</b>
 * 33  - ProximityTrigger - common/optional EC
 * 34  - PlanarMirror - common/optional EC
 * 35  - WidgetCanvas - SceneWidgetComponents
 * 36  - WebView - SceneWidgetComponents
+* 37   - <b>UNUSED</b>
 * 38  - SkyX - SkyXHydrax
 * 39  - Hydrax - SkyXHydrax
 * 40  - LaserPointer - common/optional EC
