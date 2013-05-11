@@ -12,6 +12,7 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
 * 10 - EC_Sky - OgreRenderingModule
 * 11 - EC_Terrain - EnvironmentModule
 * 12 - EC_WaterPlane - EnvironmentModule
+* 13 - EC_InputMapper - Input
 * 14 - EC_AnimationController - OgreRenderingModule
 * 15 - EC_Camera - OgreRenderingModule
 * 16 - EC_Light - OgreRenderingModule
@@ -20,6 +21,10 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
 * 19 - EC_OgreCustomObject - OgreRenderingModule
 * 20 - EC_Placeable - OgreRenderingModule
 * 21 - EC_RttTarget - OgreRenderingModule
+* 23 - EC_RigidBody - Physics
+* 24 - EC_VolumeTrigger - Physics
+* 25 - EC_DynamicComponent - Scene
+* 26 - EC_Name - Scene
 * 27 - EC_ParticleSystem - OgreRenderingModule
 * 28 - EC_Highlight - common EC
 * 29 - EC_HoveringText - common EC
@@ -33,5 +38,5 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
 * 39 - EC_Hydrax - SkyXHydrax
 * 40 - EC_LaserPointer - common EC
 * 42 - EC_WidgetBillboard - SceneWidgetComponents
+* 43 - EC_PhysicsMotor - Physics
 * 52 - EC_GraphicsViewCanvas - CanvasPlugin
-
