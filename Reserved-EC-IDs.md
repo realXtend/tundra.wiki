@@ -42,7 +42,7 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
 * 52  - GraphicsViewCanvas - CanvasPlugin
 
 ## LudoCraft
-* TODO
+* 4 - Reserved - TODO Maybe consider some other ID and leave 4 to the "core" ID range
 
 ## Adminotech
-* TODO
+* 500-??? - Reserved
