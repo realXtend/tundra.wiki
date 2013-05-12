@@ -33,12 +33,12 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
   <tr>
     <td>5</td>
     <td>Script</td>
-    <td>common/optional ECt</td>
+    <td>common/optional EC</td>
   </tr>
   <tr>
     <td>6</td>
     <td>Sound</td>
-    <td>common/optional ECt</td>
+    <td>common/optional EC</td>
   </tr>
   <tr>
     <td>7</td>
@@ -175,7 +175,7 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
   <tr>
     <td>34</td>
     <td>PlanarMirror</td>
-    <td>common/optional ECt</td>
+    <td>common/optional EC</td>
   </tr>
   <tr>
     <td>35</td>
@@ -205,7 +205,7 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
   <tr>
     <td>40</td>
     <td>LaserPointer</td>
-    <td>common/optional ECt</td>
+    <td>common/optional EC</td>
   </tr>
   <tr>
     <td>41</td>
