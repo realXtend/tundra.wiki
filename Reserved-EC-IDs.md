@@ -276,7 +276,19 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
 
 
 ## [LudoCraft](https://github.com/LudoCraft/Tundra)
-* 4 - Reserved - <b>TODO Maybe consider some other ID and release 4 to the "core" ID range</b>
+<table border="1">
+  <tr>
+    <th>ID</th>
+    <th>Component Name</th>
+    <th>Notes</th>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td>Reserved</td>
+    <td>TODO Maybe consider some other ID and release 4 to the "core" ID range</td>
+  </tr>
+</table>
+
 
 ## [Meshmoon / Adminotech Ltd.](https://github.com/Adminotech/tundra)
 <table border="1">
