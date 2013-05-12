@@ -306,3 +306,42 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
     <td>Provides teleporting in-scene or to other Meshmoon hosted scenes</td>
   </tr>
 </table>
+
+
+## [ChiruAddons / Chiru](https://github.com/Chiru/ChiruAddons)
+<table border="1">
+  <tr>
+    <th>ID</th>
+    <th>Component Name</th>
+    <th>Notes</th>
+  </tr>
+  <tr>
+    <td>50</td>
+    <td>MenuContainer</td>
+    <td>EC_Menu</td>
+  </tr>
+  <tr>
+    <td>51</td>
+    <td>MenuItem</td>
+    <td>EC_Menu</td>
+  </tr>
+  <tr>
+    <td>69</td>
+    <td>QML</td>
+    <td>QMLPlugin</td>
+  </tr>
+  <tr>
+    <td>601</td>
+    <td>VisualContainer</td>
+    <td>3dUiModule</td>
+  </tr>
+  <tr>
+    <td>903</td>
+    <td>Portal</td>
+    <td>EC_Portal</td>
+  </tr>
+</table>
+
+
+
+
