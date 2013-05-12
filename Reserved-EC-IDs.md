@@ -255,12 +255,12 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
   <tr>
     <td>50</td>
     <td><b>UNUSED</b></td>
-    <td></td>
+    <td>Used by Chiru/ChiruAddons</td>
   </tr>
   <tr>
     <td>51</td>
     <td><b>UNUSED</b></td>
-    <td></td>
+    <td>Used by Chiru/ChiruAddons</td>
   </tr>
   <tr>
     <td>52</td>
