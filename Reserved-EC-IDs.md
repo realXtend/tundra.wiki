@@ -4,57 +4,276 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
 # Organizations
 
 ## realXtend Tundra
-* 1   - Avatar - AvatarModule
-* 2   - Billboard - OgreRenderingModule
-* 3   - <b>UNUSED</b>
-* 4   - UNUSED / Used by LudoCraft
-* 5   - Script - common/optional EC
-* 6   - Sound - common/optional EC
-* 7   - <b>UNUSED</b>
-* 8   - EnvironmentLight - OgreRenderingModule
-* 9   - Fog - OgreRenderingModule
-* 10  - Sky - OgreRenderingModule
-* 11  - Terrain - EnvironmentModule
-* 12  - WaterPlane - EnvironmentModule
-* 13  - InputMapper - TundraCore
-* 14  - AnimationController - OgreRenderingModule
-* 15  - Camera - OgreRenderingModule
-* 16  - Light - OgreRenderingModule
-* 17  - Mesh - OgreRenderingModule
-* 18  - OgreCompositor - OgreRenderingModule
-* 19  - OgreCustomObject - OgreRenderingModule
-* 20  - Placeable - OgreRenderingModule
-* 21  - RttTarget - OgreRenderingModule
-* 23  - RigidBody - PhysicsModule
-* 24  - VolumeTrigger - PhysicsModule
-* 25  - DynamicComponent - TundraCore
-* 26  - Name - TundraCore
-* 27  - ParticleSystem - OgreRenderingModule
-* 28  - Highlight - common/optional EC
-* 29  - HoveringText - common/optional EC
-* 30  - TransformGizmo - common/optional EC
-* 31  - Material - OgreRenderingModule
-* 32  - <b>UNUSED</b>
-* 33  - ProximityTrigger - common/optional EC
-* 34  - PlanarMirror - common/optional EC
-* 35  - WidgetCanvas - SceneWidgetComponents
-* 36  - WebView - SceneWidgetComponents
-* 37  - <b>UNUSED</b>
-* 38  - SkyX - SkyXHydrax
-* 39  - Hydrax - SkyXHydrax
-* 40  - LaserPointer - common/optional EC
-* 41  - <b>UNUSED</b>
-* 42  - WidgetBillboard - SceneWidgetComponents
-* 43  - PhysicsMotor - PhysicsModule
-* 44  - <b>UNUSED</b>
-* 45  - <b>UNUSED</b>
-* 46  - <b>UNUSED</b>
-* 47  - <b>UNUSED</b>
-* 48  - <b>UNUSED</b>
-* 49  - <b>UNUSED</b>
-* 50  - <b>UNUSED</b>
-* 51  - <b>UNUSED</b>
-* 52  - GraphicsViewCanvas - CanvasPlugin
+<table border="1">
+  <tr>
+    <th>ID</th>
+    <th>Component Name</th>
+    <th>Notes</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Avatar</td>
+    <td>AvatarModule avatar</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>Billboard</td>
+    <td>OgreRenderingModule billboard</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><b>UNUSED</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><b>UNUSED</b></td>
+    <td>Used by Ludocraft</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td>Script</td>
+    <td>common/optional ECt</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>Sound</td>
+    <td>common/optional ECt</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><b>UNUSED</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td>EnvironmentLight</td>
+    <td>OgreRenderingModule</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td>Fog</td>
+    <td>OgreRenderingModule</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td>Sky</td>
+    <td>OgreRenderingModule</td>
+  </tr>
+  <tr>
+    <td>11</td>
+    <td>Terrain</td>
+    <td>EnvironmentModule</td>
+  </tr>
+  <tr>
+    <td>12</td>
+    <td>WaterPlane</td>
+    <td>EnvironmentModule</td>
+  </tr>
+  <tr>
+    <td>13</td>
+    <td>InputMapper</td>
+    <td>TundraCore Input</td>
+  </tr>
+  <tr>
+    <td>14</td>
+    <td>AnimationController</td>
+    <td>OgreRenderingModule</td>
+  </tr>
+  <tr>
+    <td>15</td>
+    <td>Camera</td>
+    <td>OgreRenderingModule</td>
+  </tr>
+  <tr>
+    <td>16</td>
+    <td>Light</td>
+    <td>OgreRenderingModule</td>
+  </tr>
+  <tr>
+    <td>17</td>
+    <td>Mesh</td>
+    <td>OgreRenderingModule</td>
+  </tr>
+  <tr>
+    <td>18</td>
+    <td>OgreCompositor</td>
+    <td>OgreRenderingModule</td>
+  </tr>
+  <tr>
+    <td>19</td>
+    <td>OgreCustomObject</td>
+    <td>OgreRenderingModule</td>
+  </tr>
+  <tr>
+    <td>20</td>
+    <td>Placeable</td>
+    <td>OgreRenderingModule</td>
+  </tr>
+  <tr>
+    <td>21</td>
+    <td>RttTarget</td>
+    <td>OgreRenderingModule</td>
+  </tr>
+
+
+  <tr>
+    <td>23</td>
+    <td>RigidBody</td>
+    <td>PhysicsModule</td>
+  </tr>
+  <tr>
+    <td>24</td>
+    <td>VolumeTrigger</td>
+    <td>PhysicsModule</td>
+  </tr>
+  <tr>
+    <td>25</td>
+    <td>DynamicComponent</td>
+    <td>TundraCore</td>
+  </tr>
+  <tr>
+    <td>26</td>
+    <td>Name</td>
+    <td>TundraCore</td>
+  </tr>
+  <tr>
+    <td>27</td>
+    <td>ParticleSystem</td>
+    <td>OgreRenderingModule</td>
+  </tr>
+  <tr>
+    <td>28</td>
+    <td>Highlight</td>
+    <td>common/optional EC</td>
+  </tr>
+  <tr>
+    <td>29</td>
+    <td>HoveringText</td>
+    <td>common/optional EC</td>
+  </tr>
+  <tr>
+    <td>30</td>
+    <td>TransformGizmo</td>
+    <td>common/optional EC</td>
+  </tr>
+  <tr>
+    <td>31</td>
+    <td>Material</td>
+    <td>OgreRenderingModule</td>
+  </tr>
+  <tr>
+    <td>32</td>
+    <td><b>UNUSED</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>33</td>
+    <td>ProximityTrigger</td>
+    <td>common/optional EC</td>
+  </tr>
+  <tr>
+    <td>34</td>
+    <td>PlanarMirror</td>
+    <td>common/optional ECt</td>
+  </tr>
+  <tr>
+    <td>35</td>
+    <td>WidgetCanvas</td>
+    <td>SceneWidgetComponents</td>
+  </tr>
+  <tr>
+    <td>36</td>
+    <td>WebView</td>
+    <td>SceneWidgetComponents</td>
+  </tr>
+  <tr>
+    <td>37</td>
+    <td><b>UNUSED</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>38</td>
+    <td>SkyX</td>
+    <td>SkyXHydrax</td>
+  </tr>
+  <tr>
+    <td>39</td>
+    <td>Hydrax</td>
+    <td>SkyXHydrax</td>
+  </tr>
+  <tr>
+    <td>40</td>
+    <td>LaserPointer</td>
+    <td>common/optional ECt</td>
+  </tr>
+  <tr>
+    <td>41</td>
+    <td><b>UNUSED</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>42</td>
+    <td>WidgetBillboard</td>
+    <td>SceneWidgetComponents</td>
+  </tr>
+  <tr>
+    <td>43</td>
+    <td>PhysicsMotor</td>
+    <td>PhysicsModule</td>
+  </tr>
+  <tr>
+    <td>44</td>
+    <td><b>UNUSED</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>45</td>
+    <td><b>UNUSED</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>46</td>
+    <td><b>UNUSED</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>47</td>
+    <td><b>UNUSED</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>48</td>
+    <td><b>UNUSED</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>49</td>
+    <td><b>UNUSED</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>50</td>
+    <td><b>UNUSED</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>51</td>
+    <td><b>UNUSED</b></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>52</td>
+    <td>GraphicsViewCanvas</td>
+    <td>CanvasPlugin</td>
+  </tr>
+</table>
+
+
+
+
+
+
 
 ## [LudoCraft](https://github.com/LudoCraft/Tundra)
 * 4 - Reserved - <b>TODO Maybe consider some other ID and release 4 to the "core" ID range</b>
