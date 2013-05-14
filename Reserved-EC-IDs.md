@@ -3,7 +3,7 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
 
 # Organizations
 
-## [realXtend/Tundra](https://github.com/realxtend/tundra)
+## [realXtend Tundra](https://github.com/realxtend/tundra)
 ## 
 <table border="1">
   <tr>
@@ -14,12 +14,12 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
   <tr>
     <td>1</td>
     <td>Avatar</td>
-    <td>AvatarModule avatar</td>
+    <td>AvatarModule</td>
   </tr>
   <tr>
     <td>2</td>
     <td>Billboard</td>
-    <td>OgreRenderingModule billboard</td>
+    <td>OgreRenderingModule</td>
   </tr>
   <tr>
     <td>3</td>
@@ -74,7 +74,7 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
   <tr>
     <td>13</td>
     <td>InputMapper</td>
-    <td>TundraCore Input</td>
+    <td>TundraCore</td>
   </tr>
   <tr>
     <td>14</td>
@@ -276,6 +276,7 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
     <th>Component Name</th>
     <th>Notes</th>
   </tr>
+</table>
 
 ## [LudoCraft](https://github.com/LudoCraft/Tundra)
 <table border="1">
