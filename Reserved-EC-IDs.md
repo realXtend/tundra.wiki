@@ -191,7 +191,7 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
   <tr>
     <td>37</td>
     <td><b>UNUSED</b></td>
-    <td></td>
+    <td>Used by realXtend/TundraAddons.</td>
   </tr>
   <tr>
     <td>38</td>
@@ -275,6 +275,11 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
     <th>ID</th>
     <th>Component Name</th>
     <th>Notes</th>
+  </tr>
+  <tr>
+    <td>37</td>
+    <td>MediaPlayer</td>
+    <td>VlcPlugin media player component</td>
   </tr>
 </table>
 
