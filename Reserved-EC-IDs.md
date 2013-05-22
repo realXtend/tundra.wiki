@@ -28,7 +28,7 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
   </tr>
   <tr>
     <td>4</td>
-    <td><b>UNUSED</b></td>
+    <td><b>RESERVED</b></td>
     <td>Used by Ludocraft</td>
   </tr>
   <tr>
@@ -190,7 +190,7 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
   </tr>
   <tr>
     <td>37</td>
-    <td><b>UNUSED</b></td>
+    <td><b>RESERVED</b></td>
     <td>Used by realXtend/TundraAddons</td>
   </tr>
   <tr>
@@ -255,12 +255,12 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
   </tr>
   <tr>
     <td>50</td>
-    <td><b>UNUSED</b></td>
+    <td><b>RESERVED</b></td>
     <td>Used by Chiru/ChiruAddons</td>
   </tr>
   <tr>
     <td>51</td>
-    <td><b>UNUSED</b></td>
+    <td><b>RESERVED</b></td>
     <td>Used by Chiru/ChiruAddons</td>
   </tr>
   <tr>
