@@ -191,7 +191,7 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
   <tr>
     <td>37</td>
     <td><b>UNUSED</b></td>
-    <td>Used by realXtend/TundraAddons.</td>
+    <td>Used by realXtend/TundraAddons</td>
   </tr>
   <tr>
     <td>38</td>
