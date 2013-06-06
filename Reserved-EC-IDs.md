@@ -268,6 +268,11 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
     <td>GraphicsViewCanvas</td>
     <td>CanvasPlugin</td>
   </tr>
+  <tr>
+    <td>53</td>
+    <td>PhysicsConstraint</td>
+    <td>PhysicsModule</td>
+  </tr>
 </table>
 ## [realXtend/TundraAddons](https://github.com/realxtend/TundraAddons)
 <table border="1">
