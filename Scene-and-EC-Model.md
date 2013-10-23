@@ -1,16 +1,16 @@
-# Scene #
+## Scene ##
 
 Scene consists of 0 to N Entities.
 
-# Entity #
+## Entity ##
 
 Entity consists of 0 to N Components.
 
-# Component #
+## Component ##
 
 Component consists of 0 to N Attributes.
 
-# Basics #
+## Basics ##
 
 Components can be added to any Entity in the scene. The components define the functionality/behaviour of the Entity.
 
@@ -18,13 +18,13 @@ A Component consists of Attributes. Each attribute has a name and a type. Once t
 
 The components listed on this page are not a full list of available components in Tundra, but a list that will be relevant in brainstorming the [XML3D](http://xml3d.org/) integration. For a full list of component refer to the [Tundra doxygen documentation](http://doc.meshmoon.com/doxygen/annotated.html).
 
-# Creating new components #
+## Creating new components ##
 
 The Tundra component system is extendable, so anyone can define a component and add it to the system. Usually outside of the Tundra core SDK this happens by loading C++ plugins during runtime that declare/register the component structure to both the server and client.
 
-# List of Components #
+## List of Components ##
 
-## Core ##
+### Core ###
 
 **EC_Name**
 * Adds a non-unique name for an entity. This can be used to query scene for Entities. Description and group can be used by application logic to create groups and define metadata (lighter alternative to using EC_DynamicComponent)
@@ -34,7 +34,7 @@ The Tundra component system is extendable, so anyone can define a component and 
 * Special component thats structure is not statically defined, but can be defined during runtime. This is useful on script logic to store custom data for the application and have it persist in the scene state.
 * Main attributes: defined during runtime, all 17 attribute types are available.
 
-## Rendering ##
+### Rendering ###
 
 **EC_Placeable**
 * Adds this Entity to the rendering scene graph by creating a scene node to it.
@@ -67,7 +67,7 @@ The Tundra component system is extendable, so anyone can define a component and 
 * Attaches itself to the parent Entitys Placeable components scene node.
 * Main attributes: materialRef (AssetReference), position (Float3: relative offset from Placeable), size and visibility (Bool).
 
-## Environment ##
+### Environment ###
 
 **EC_Sky**
 * Adds a skybox to the scene. There are multiple sky component from skybox to more comple dome with volumetric cloud rendering etc.
@@ -77,19 +77,19 @@ The Tundra component system is extendable, so anyone can define a component and 
 * Adds water to the scene. There are multiple water components from waterplane to complex realtime water rendering.
 * Main attributes: water position/height and size.
 
-## Extra Visuals ##
+### Extra Visuals ###
 
 **EC_WebBrowser**
 * Creates a web browser (with 3D input etc.) render to the mesh surface (replacing the original materil in that submesh).
 * Main attributes: url (String), resolution (Float2), accept3DInput (Bool) etc.
 
-## Scripting ##
+### Scripting ###
 
 **EC_Script**
 * Defines a script resource that should be loaded and executed.
 * Main attributes: scriptRef (AssetReference), runMode (Int/Enum: Server, Client or Both), runOnLoad (Bool: if should be execute after load completes. If false application logic can execute the script.)
 
-## Physics ##
+### Physics ###
 
 **EC_RigidBody**
 * Adds a rigid body object to the physics simulation world for collision & dynamics response. On the native Tundra client/server, the physics simulation world will always be created along with the scene if the PhysicsModule plugin is loaded. Web client does not currently simulate physics.
@@ -97,9 +97,9 @@ The Tundra component system is extendable, so anyone can define a component and 
 * The collision shape of the rigid body can either be a primitive like box, sphere, capsule, cylinder, or derived from rendering mesh data (trianglemesh or convex hull). The size attribute and the scale from the EC_Placeable's transform are combined to find the final size for the collision shape.
 * Main attributes: mass (Real), friction (Real), restitution (Real), linearVelocity (Float3), angularVelocity (Float3), shapeType (enum Int), size (Float3), collisionMeshRef (AssetReference)
 
-# Attribute #
+## Attribute ##
 
-## List of Attribute types ##
+### List of Attribute types ###
 
 This is the mapping of attribute type id to the type name of the available attribute types in Tundra.
 
