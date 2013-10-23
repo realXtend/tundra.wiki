@@ -14,7 +14,7 @@ Component consists of 0 to N Attributes.
 
 Components can be added to any Entity in the scene. The components define the functionality/behaviour of the Entity.
 
-A Component consists of Attributes. Each attribute has a name and a type. Once this structure is defined it can automatically be synchronized over the network, whatever the structure may be, without doing any networking code / message definitions to the components implementation. For more on the network syncronization refer to the [[RealXtend Tundra protocol|Tundra protocol]].
+A Component consists of Attributes. Each attribute has a name and a type. Once this structure is defined it can automatically be synchronized over the network, whatever the structure may be, without doing any networking code / message definitions to the components implementation. For more on the network syncronization refer to the [[realXtend Tundra protocol|Tundra protocol]].
 
 The components listed on this page are not a full list of available components in Tundra, but a list that will be relevant in brainstorming the [XML3D](http://xml3d.org/) integration. For a full list of component refer to the [Tundra doxygen documentation](http://doc.meshmoon.com/doxygen/annotated.html).
 
