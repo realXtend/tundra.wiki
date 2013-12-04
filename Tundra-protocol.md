@@ -273,64 +273,64 @@ QPoint = 17;
 
 Attribute encodings:
 
-String
+=== String ===
 ```
 <U16>     Length of UTF8-encoded data in bytes
 <n bytes> UTF8 representation of the string
 ```
 
-Int
+=== Int ===
 ```
 Stored as a signed 32-bit value, little endian.
 ```
 
-Real
+=== Real ===
 ```
 Stored as a 32-bit floating point value according to the IEEE 754 standard.
 ```
 
-Color
+=== Color ===
 ```
 Stored as four consecutive 32-bit floating point values: r, g, b, a.
 ```
 
-Float2
+=== Float2 ===
 ```
 Stored as two consecutive 32-bit floating point values: x, y.
 ```
 
-Float3
+=== Float3 ===
 ```
 Stored as three consecutive 32-bit floating point values: x, y, z.
 ```
 
-Float4
+=== Float4 ===
 ```
 Stored as four consecutive 32-bit floating point values: x, y, z, w.
 ```
 
-Bool
+=== Bool ===
 ```
 Stored as a 8-bit byte. Zero for false, nonzero for true.
 ```
 
-UInt
+=== UInt ===
 ```
 Stored as an unsigned 32-bit value, little endian.
 ```
 
-Quat
+=== Quat ===
 ```
 Stored as four consecutive 32-bit floating point values: x, y, z, w. Same as Float4 but represents a rotation.
 ```
 
-AssetReference
+=== AssetReference ===
 ```
 <U8>      Length of asset reference in bytes
 <n bytes> Asset reference as an ASCII / LATIN1 string
 ```
 
-AssetReferenceList
+=== AssetReferenceList ===
 ```
 <U8>      Number of asset references in the list
 
@@ -339,19 +339,19 @@ Repeat for each asset reference:
 <n bytes> Asset reference as an ASCII / LATIN1 string
 ```
 
-EntityReference
+=== EntityReference ===
 ```
 <U8>      Length of entity reference in bytes
 <n bytes> Entity reference as an ASCII / LATIN1 string
 ```
 
-QVariant
+=== QVariant ===
 ```
 <U8>      Length of variant in bytes
 <n bytes> Variant as an ASCII / LATIN1 string
 ```
 
-QVariantList
+=== QVariantList ===
 ```
 <U8>      Number of variants in the list
 
@@ -360,12 +360,13 @@ Repeat for each variant:
 <n bytes> Variant as an ASCII / LATIN1 string
 ```
 
-Transform
+=== Transform ===
 ```
-Stored as nine consecutive 32-bit floating point values. Rotation is in degrees & Euler angles. posX, posY, posZ, rotX, rotY, rotZ, scaleX, scaleY, scaleZ
+Stored as nine consecutive 32-bit floating point values. Rotation is in degrees & Euler angles. 
+posX, posY, posZ, rotX, rotY, rotZ, scaleX, scaleY, scaleZ
 ```
 
-QPoint
+=== QPoint ===
 ```
 Stored as two consecutive 32-bit little-endian signed integer values: x, y.
 ```
@@ -402,3 +403,10 @@ script. Instead Tundra provides the EC_DynamicComponent, which contains
 only non-fixed (dynamic) attributes, and which a script can access to
 create an arbitrary attribute structure. This attribute structure will
 then be synchronized over the network as expected.
+
+In the future, all ASCII / LATIN1 encoded strings (with 8-bit length prepended)
+should be eliminated  from the protocol and be replaced with UTF8-encoded strings
+(with 16-bit, or preferable VLE encoded length prepended). However this is a
+protocol breaking change and at the same time protocol versioning should be
+introduced to be able to handle compatibility with older clients.
+
