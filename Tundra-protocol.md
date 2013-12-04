@@ -35,12 +35,14 @@ EC_Placeable, the set of attributes is fixed.
 
 The network messages used in scene synchronization with their basic binary
 structure follow below. Many such messages can be packed to a UDP packet;
-in WebSocket terms one message could be one data frame. A key concept in
+in WebSocket terms one message is one data frame. A key concept in
 the messages is encoding unsigned integers such as entity ID's as
 variable-length: either 8, 16 or 32 bits depending on the magnitude, to
 optimize for size. This is marked as VLE8/16/32 below. As for other data
 types, U8 is an unsigned byte, and String is a string with length
 prepended as an unsigned byte, so maximum length is 255.
+
+All values are transmitted as little-endian.
 
 ## Messages ##
 
@@ -51,8 +53,8 @@ First thing in each network message is the message ID as U16. This ID will tell 
 Application logic can add any login properties before the connection is attempted, these properties are sent to the server for inspection. Tundra core does not validate any login properties, this is left for the application developer.
 
 ```
-<U16>        Length of string data.
-<String>     Login properties as XML.
+<U16>        Byte length of string data.
+<n bytes>    Login properties as UTF8-encoded string.
 ```
 
 Example of the login properties XML syntax:
@@ -243,6 +245,129 @@ Synchronizes arbitrary remote procedure call-like actions with string parameters
 Repeat for each parameter:
 <VLE8/16/32> Length of parameter
 <n bytes>    Parameter as an ASCII / LATIN1 string
+```
+
+## Attribute types and their binary encodings ##
+
+Here is the full list of the attribute types supported by the Tundra protocol.
+
+```
+String = 1;
+Int = 2;
+Real = 3;
+Color = 4;
+Float2 = 5;
+Float3 = 6;
+Float4 = 7;
+Bool = 8;
+UInt = 9;
+Quat = 10;
+AssetReference = 11;
+AssetReferenceList = 12;
+EntityReference = 13;
+QVariant = 14;
+QVariantList = 15;
+Transform = 16;
+QPoint = 17;
+```
+
+Attribute encodings:
+
+String
+```
+<U16>     Length of UTF8-encoded data in bytes
+<n bytes> UTF8 representation of the string
+```
+
+Int
+```
+Stored as a signed 32-bit value, little endian.
+```
+
+Real
+```
+Stored as a 32-bit floating point value according to the IEEE 754 standard.
+```
+
+Color
+```
+Stored as four consecutive 32-bit floating point values: r, g, b, a.
+```
+
+Float2
+```
+Stored as two consecutive 32-bit floating point values: x, y.
+```
+
+Float3
+```
+Stored as three consecutive 32-bit floating point values: x, y, z.
+```
+
+Float4
+```
+Stored as four consecutive 32-bit floating point values: x, y, z, w.
+```
+
+Bool
+```
+Stored as a 8-bit byte. Zero for false, nonzero for true.
+```
+
+UInt
+```
+Stored as an unsigned 32-bit value, little endian.
+```
+
+Quat
+```
+Stored as four consecutive 32-bit floating point values: x, y, z, w. Same as Float4 but represents a rotation.
+```
+
+AssetReference
+```
+<U8>      Length of asset reference in bytes
+<n bytes> Asset reference as an ASCII / LATIN1 string
+```
+
+AssetReferenceList
+```
+<U8>      Number of asset references in the list
+
+Repeat for each asset reference:
+<U8>      Length of asset reference in bytes
+<n bytes> Asset reference as an ASCII / LATIN1 string
+```
+
+EntityReference
+```
+<U8>      Length of entity reference in bytes
+<n bytes> Entity reference as an ASCII / LATIN1 string
+```
+
+QVariant
+```
+<U8>      Length of variant in bytes
+<n bytes> Variant as an ASCII / LATIN1 string
+```
+
+QVariantList
+```
+<U8>      Number of variants in the list
+
+Repeat for each variant:
+<U8>      Length of variant in bytes
+<n bytes> Variant as an ASCII / LATIN1 string
+```
+
+Transform
+```
+Stored as nine consecutive 32-bit floating point values. Rotation is in degrees & Euler angles. posX, posY, posZ, rotX, rotY, rotZ, scaleX, scaleY, scaleZ
+```
+
+QPoint
+```
+Stored as two consecutive 32-bit little-endian signed integer values: x, y.
 ```
 
 ## Optimizations ##
