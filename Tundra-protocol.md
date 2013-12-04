@@ -231,7 +231,7 @@ Synchronizes the removal of an entity from the scene.
 
 ### 120: EntityAction ###
 
-Synchronizes arbitrary remote procedure call-like actions with string parameters between the server and the client. Either can act as the originator.
+Synchronizes arbitrary remote procedure call-like actions with string parameters between the server and the client. The action is always connected to a single scene entity. Both the server and the client can send actions.
 
 ```
 <U32>     Entity ID
