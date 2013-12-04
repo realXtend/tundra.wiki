@@ -115,16 +115,6 @@ For each dynamically created attribute:
 Note that specifying the attribute data block size allows clients to skip
 components they don't know of.
 
-
-### 116: RemoveEntity ###
-
-Synchronizes the removal of an entity from the scene.
-
-```
-<VLE8/16/32> Scene ID
-<VLE8/16/32> Entity ID
-```
-
 ### 111: CreateComponents ###
 
 Synchronizes the creation of one or more components to an entity.
@@ -144,21 +134,6 @@ Repeat for each component:
 <n bytes>    Attribute data block, like in CreateEntity
 ```
 
-### 115: RemoveComponents ###
-
-Synchronizes the removal of one or more components from an entity.
-
-```
-<VLE8/16/32> Scene ID
-<VLE8/16/32> Entity ID
-```
-
-Repeat for each component:
-
-```
-<VLE8/16/32> Component ID within the entity
-```
-
 ### 112: CreateAttributes ###
 
 Synchronizes the creation of dynamic attributes into an entity's components.
@@ -176,22 +151,6 @@ Repeat for each attribute:
 <U8>         Attribute type ID
 <String>     Attribute name
 <n bytes>    Attribute binary data, size depends on type ID
-```
-
-### 114: RemoveAttributes ###
-
-Synchronizes the removal of dynamic attributes from an entity's components.
-
-```
-<VLE8/16/32> Scene ID
-<VLE8/16/32> Entity ID
-```
-
-Repeat for each attribute:
-
-```
-<VLE8/16/32> Component ID within the entity
-<U8>         Attribute index within component
 ```
 
 ### 113: EditAttributes ###
@@ -228,6 +187,62 @@ Bit value 1: Flag indexing - repeat until end of data block reached:
 ```
 <Bit>       Attribute changed flag, starting from attribute index 0
 <n bytes>   If changed flag is 1, attribute binary data follows. If flag is 0, attribute stayed same and no data is present - proceed to reading the next flag
+```
+
+### 114: RemoveAttributes ###
+
+Synchronizes the removal of dynamic attributes from an entity's components.
+
+```
+<VLE8/16/32> Scene ID
+<VLE8/16/32> Entity ID
+```
+
+Repeat for each attribute:
+
+```
+<VLE8/16/32> Component ID within the entity
+<U8>         Attribute index within component
+```
+
+### 115: RemoveComponents ###
+
+Synchronizes the removal of one or more components from an entity.
+
+```
+<VLE8/16/32> Scene ID
+<VLE8/16/32> Entity ID
+```
+
+Repeat for each component:
+
+```
+<VLE8/16/32> Component ID within the entity
+```
+
+### 116: RemoveEntity ###
+
+Synchronizes the removal of an entity from the scene.
+
+```
+<VLE8/16/32> Scene ID
+<VLE8/16/32> Entity ID
+```
+
+### 120: EntityAction ###
+
+Synchronizes arbitrary remote procedure call-like actions with string parameters between the server and the client. Either can act as the originator.
+
+```
+<U32>     Entity ID
+<U8>      Length of action name
+<n bytes> Action name as an ASCII / LATIN1 string
+<U8>      Execution type (where action should be executed) which is a bitmask of 1 = locally, 2 = on server, 4 = on peers (all other connected clients)
+<U8>      Number of parameters
+
+Repeat for each parameter:
+<VLE8/16/32> Length of parameter
+<n bytes>    Parameter as an ASCII / LATIN1 string
 ```
 
 ## Optimizations ##
