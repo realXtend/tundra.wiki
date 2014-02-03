@@ -8,13 +8,16 @@ Entity consists of 0 to N Components.
 
 ## Component ##
 
-Component (entity-component, EC) consists of 0 to N Attributes.
+Component (Entity-Component, EC) consists of 0 to N Attributes.
+
+## Entity Action ##
+TODO
 
 ## Basics ##
 
-Components can be added to any Entity in the scene. The components define the functionality/behavior of the Entity.
+Components can be added to any Entity in the scene. The components define the functionality/behavior of the Entity. Entity itself has no data whatsoever and is identified by a unique ID number. Entity can be local (non-replicated) or replicated. Entity can also be temporary (not saved to disk by default when the scene is saved). Component can be local or replicated.
 
-A Component consists of Attributes. Each attribute has a name and a type. Once this structure is defined it can automatically be synchronized over the network, whatever the structure may be, without doing any networking code / message definitions to the components implementation. For more on the network synchronization refer to the [[realXtend Tundra protocol|Tundra protocol]].
+A Component consists of Attributes. Each attribute has an ID (string) and a type. Once this structure is defined it can automatically be synchronized over the network, whatever the structure may be, without doing any networking code / message definitions to the components implementation. For more on the network synchronization refer to the [[realXtend Tundra protocol|Tundra protocol]].
 
 The components listed on this page are not a full list of available components in Tundra, but a list that will be relevant in brainstorming the [XML3D](http://xml3d.org/) integration. For a full list of component refer to the [Tundra doxygen documentation](http://doc.meshmoon.com/doxygen/annotated.html).
 
