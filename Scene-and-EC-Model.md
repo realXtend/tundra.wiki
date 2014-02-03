@@ -125,4 +125,4 @@ This is the mapping of attribute type id to the type name of the available attri
 
 **(1)** Essentially a string but has different semantics and there for a separate type to avoid confusion from app developers etc.
 
-**(2)** [QVariant](http://qt-project.org/doc/qt-4.8/qvariant.html) is a Qt class that has various types. Over the wire these are always just converted to a string. This is not a relevant type to support from a generic design standpoint.
+**(2)** [QVariant](http://qt-project.org/doc/qt-4.8/qvariant.html) is a Qt class the encapsulates arbitrary types (a single value of a single type at a time). Over the wire these are always just converted to a string. Typically f.ex. a QVariantList Attribute is used for list of integers or strings. This is not a relevant type to support from a generic design standpoint.
