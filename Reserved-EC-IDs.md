@@ -74,7 +74,7 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
   <tr>
     <td>13</td>
     <td>InputMapper</td>
-    <td>TundraCore, <b>ote that this component is deprecated</b></td>
+    <td>TundraCore <b>DEPRECATED</b></td>
   </tr>
   <tr>
     <td>14</td>
