@@ -311,6 +311,11 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
     <th>Notes</th>
   </tr>
   <tr>
+    <td>108</td>
+    <td>StencilGlow</td>
+    <td>Adds an outline to a mesh</td>
+  </tr>
+  <tr>
     <td>500</td>
     <td>MeshmoonAvatar</td>
     <td>Collada based avatar with a JSON description asset</td>
