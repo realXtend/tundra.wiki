@@ -339,15 +339,23 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
     <td>504</td>
     <td></td>
     <td></td>
+  </tr>
+  <tr>
     <td>505</td>
     <td></td>
     <td></td>
+  </tr>
+  <tr>
     <td>506</td>
     <td></td>
     <td></td>
+  </tr>
+  <tr>
     <td>507</td>
     <td></td>
     <td></td>
+  </tr>
+  <tr>
     <td>508</td>
     <td></td>
     <td></td>
