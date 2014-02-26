@@ -335,6 +335,23 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
     <td>MeshmoonTeleport</td>
     <td>Provides teleporting in-scene or to other Meshmoon hosted scenes</td>
   </tr>
+  <tr>
+    <td>504</td>
+    <td></td>
+    <td></td>
+    <td>505</td>
+    <td></td>
+    <td></td>
+    <td>506</td>
+    <td></td>
+    <td></td>
+    <td>507</td>
+    <td></td>
+    <td></td>
+    <td>508</td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>
 
 
