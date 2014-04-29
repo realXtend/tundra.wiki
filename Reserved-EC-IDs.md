@@ -298,7 +298,7 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
   <tr>
     <td>4</td>
     <td>Reserved</td>
-    <td>TODO Maybe consider some other ID and release 4 to the "core" ID range</td>
+    <td><b>TODO Consider some other ID and release 4 to the "core" ID range</b></td>
   </tr>
 </table>
 
@@ -373,17 +373,17 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
   <tr>
     <td>50</td>
     <td>MenuContainer</td>
-    <td>EC_Menu <b>TODO Maybe consider some other ID and release 69 to the "core" ID range.</b></td>
+    <td>EC_Menu <b>TODO Consider some other ID and release 50 to the "core" ID range.</b></td>
   </tr>
   <tr>
     <td>51</td>
     <td>MenuItem</td>
-    <td>EC_Menu <b>TODO Maybe consider some other ID and release 69 to the "core" ID range.</b></td>
+    <td>EC_Menu <b>TODO Consider some other ID and release 51 to the "core" ID range.</b></td>
   </tr>
   <tr>
     <td>69</td>
     <td>QML</td>
-    <td>QMLPlugin <b>TODO Maybe consider some other ID and release 69 to the "core" ID range.</b></td>
+    <td>QMLPlugin <b>TODO Consider some other ID and release 69 to the "core" ID range.</b></td>
   </tr>
   <tr>
     <td>601</td>
