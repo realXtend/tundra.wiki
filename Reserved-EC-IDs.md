@@ -43,8 +43,8 @@ This page documents reserved entity component IDs. These IDs are reserved and sh
   </tr>
   <tr>
     <td>7</td>
-    <td><b>UNUSED</b></td>
-    <td></td>
+    <td>SoundListener</td>
+    <td>common/optional EC</td>
   </tr>
   <tr>
     <td>8</td>
