@@ -11,7 +11,8 @@ Entity consists of 0 to N Components.
 Component (Entity-Component, EC) consists of 0 to N Attributes.
 
 ## Entity Action ##
-TODO
+
+Entity Action signaling mechanism between entities.
 
 ## Basics ##
 
