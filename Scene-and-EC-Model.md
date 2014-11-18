@@ -10,10 +10,6 @@ Entity consists of 0 to N Components.
 
 Component (Entity-Component, EC) consists of 0 to N Attributes.
 
-## Entity Action ##
-
-Entity Action signaling mechanism between entities.
-
 ## Basics ##
 
 Components can be added to any Entity in the scene. The components define the functionality/behavior of the Entity. Entity itself has no data whatsoever and is identified by a unique ID number. Entity can be local (non-replicated) or replicated. Entity can also be temporary (not saved to disk by default when the scene is saved). Component can be local or replicated.
@@ -25,6 +21,10 @@ The components listed on this page are not a full list of available components i
 ## Creating new components ##
 
 The Tundra component system is extendable, so anyone can define a component and add it to the system. Usually outside of the Tundra core SDK this happens by loading C++ plugins during runtime that declare/register the component structure to both the server and client.
+
+## Entity Action ##
+
+Entity Action represents an executable command on an Entity. Components can register to entity actions by using Entity::ConnectAction. Actions cannot be created directly, they're created by the Entity. Actions can be triggered by Entity::Exec, where the following parameters are passed: ExecType, Action, and Parameters. Execution type defines where action is executed, i.e. we can use local+server, local+peers(all clients but not server), server+peers (everyone except me), and local+server+peers (everyone). Action is string id to tell entity, what action needs to get triggered. Parameters are string variables passed to action listeners.
 
 ## List of Components ##
 
