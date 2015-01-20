@@ -124,8 +124,8 @@ This is the mapping of attribute type id to the type name of the available attri
 * 14 : (Q)Variant **(2)**
 * 15 : (Q)VariantList
 * 16 : Transform (pos, rot and scale vectors)
-* 17 : (Q)Point (pretty much deprecated, use Float2)
+* 17 : (Q)Point (pair of signed integers; pretty much unused/deprecated, use Float2)
 
-**(1)** Essentially a string but has different semantics and there for a separate type to avoid confusion from app developers etc.
+**(1)** Essentially a string but has different semantics and additional type information and possible functionality.
 
 **(2)** [QVariant](http://qt-project.org/doc/qt-4.8/qvariant.html) is a Qt class the encapsulates arbitrary types (a single value of a single type at a time). Over the wire these are always just converted to a string. Typically f.ex. a QVariantList Attribute is used for list of integers or strings. This is not a relevant type to support from a generic design standpoint.
