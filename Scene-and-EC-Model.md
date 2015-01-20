@@ -1,22 +1,21 @@
 ## Scene ##
 
-Scene consists of 0 to N Entities.
+Scenes are identified by their name (ID possible in the future, if wanted/needed). Currently only the first created scene is replicated and the rest of the possible scenes are local. Scene consists of 0 to N Entities. 
 
 ## Entity ##
 
-Entity consists of 0 to N Components.
+Entity itself has no data whatsoever and is identified by a unique ID number. Entity can be local (non-replicated) or replicated. Entity can also be temporary (not saved to disk by default when the scene is saved). Entity consists of 0 to N Components.
 
 ## Component ##
 
-Component (Entity-Component, EC) consists of 0 to N Attributes.
+Components can be added to any Entity in the scene. The components define the functionality/behavior of the Entity. 
+Component (Entity-Component, EC) consists of 0 to N Attributes. Component can be local or replicated.
 
-## Basics ##
-
-Components can be added to any Entity in the scene. The components define the functionality/behavior of the Entity. Entity itself has no data whatsoever and is identified by a unique ID number. Entity can be local (non-replicated) or replicated. Entity can also be temporary (not saved to disk by default when the scene is saved). Component can be local or replicated.
+## Attribute ##
 
 A Component consists of Attributes. Each attribute has an ID (string) and a type. Once this structure is defined it can automatically be synchronized over the network, whatever the structure may be, without doing any networking code / message definitions to the components implementation. For more on the network synchronization refer to the [[realXtend Tundra protocol|Tundra protocol]].
 
-The components listed on this page are not a full list of available components in Tundra, but a list that will be relevant in brainstorming the [XML3D](http://xml3d.org/) integration. For a full list of component refer to the [Tundra doxygen documentation](http://doc.meshmoon.com/doxygen/annotated.html).
+The components listed on this page are not a full list of available components in Tundra, but a list that will be relevant in brainstorming the [XML3D](http://xml3d.org/) integration. For a full list of components, refer to the [Tundra class reference](http://doc.meshmoon.com/doxygen/annotated.html).
 
 ## Creating new components ##
 
@@ -24,7 +23,7 @@ The Tundra component system is extendable, so anyone can define a component and 
 
 ## Entity Action ##
 
-Entity Action represents an executable command on an Entity. Components can register to entity actions by using Entity::ConnectAction. Actions cannot be created directly, they're created by the Entity. Actions can be triggered by Entity::Exec, where the following parameters are passed: ExecType, Action, and Parameters. Execution type defines where action is executed, i.e. we can use local+server, local+peers(all clients but not server), server+peers (everyone except me), and local+server+peers (everyone). Action is string id to tell entity, what action needs to get triggered. Parameters are string variables passed to action listeners.
+Entity Action represents an executable command on an Entity. Components can register to entity actions by using `Entity::ConnectAction()`. Actions cannot be created directly, they're created by the Entity. Actions can be triggered by `Entity::Exec()`, where the following parameters are passed: ExecType, Action, and Parameters. Execution type defines where action is executed, i.e. we can use local+server, local+peers(all clients but not server), server+peers (everyone except me), and local+server+peers (everyone). Action is string id to tell entity, what action needs to get triggered. Parameters are string variables passed to action listeners.
 
 ## List of Components ##
 
@@ -122,10 +121,10 @@ This is the mapping of attribute type id to the type name of the available attri
 * 11 : AssetReference **(1)**
 * 12 : AssetReferenceList
 * 13 : EntityReference **(1)**
-* 14 : QVariant **(2)**
-* 15 : QVariantList
+* 14 : (Q)Variant **(2)**
+* 15 : (Q)VariantList
 * 16 : Transform (pos, rot and scale vectors)
-* 17 : QPoint (pretty much deprecated, use Float2)
+* 17 : (Q)Point (pretty much deprecated, use Float2)
 
 **(1)** Essentially a string but has different semantics and there for a separate type to avoid confusion from app developers etc.
 
