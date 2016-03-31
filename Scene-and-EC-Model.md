@@ -23,7 +23,18 @@ The Tundra component system is extendable, so anyone can define a component and 
 
 ## Entity Action ##
 
-Entity Action represents an executable command on an Entity. Components can register to entity actions by using `Entity::ConnectAction()`. Actions cannot be created directly, they're created by the Entity. Actions can be triggered by `Entity::Exec()`, where the following parameters are passed: ExecType, Action, and Parameters. Execution type defines where action is executed, i.e. we can use local+server, local+peers(all clients but not server), server+peers (everyone except me), and local+server+peers (everyone). Action is string id to tell entity, what action needs to get triggered. Parameters are string variables passed to action listeners.
+Entity Action represents an executable command on an Entity. Components can register to listen spesific actions by using `Entity::ConnectAction()`. Actions can be triggered by `Entity::Exec()`, where the following parameters are passed:
+
+ExecType: defines where action is executed
+* **local**: Self
+* **server**: Hosting server
+* **peers**: All clients exept me
+
+i.e. we can use local+server (self and server), local+peers(all clients but not server), server+peers (everyone except me), and local+server+peers (everyone).
+
+Id: String id that entity uses to identify what action needs triggering
+
+Parameters: are passed as string array
 
 ## List of Components ##
 
