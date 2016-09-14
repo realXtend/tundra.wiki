@@ -23,7 +23,7 @@ The Tundra component system is extendable, so anyone can define a component and 
 
 ## Entity Action ##
 
-Entity Action represents an executable command on an Entity. Components can register to listen spesific actions by using `Entity::ConnectAction()`. Actions can be triggered by `Entity::Exec()`, where the following parameters are passed:
+Entity Action represents an executable command on an Entity. Components can register to listen specific actions by using `Entity::ConnectAction()`. Actions can be triggered by `Entity::Exec()`, where the following parameters are passed:
 
 ExecType: defines where action is executed
 * **local**: Self
